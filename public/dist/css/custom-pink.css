@@ -1,0 +1,55 @@
+.content-wrapper {
+    background-color: #fbe9f0;
+}
+	  .btn-custom{
+		  background-color: #b62159;
+		  color:white;
+	  }
+	.ck-editor__editable {
+    min-height: 200px;
+}
+.sidebar-dark-primary{
+		background-color: #b62159;
+}
+	
+	.sidebar-dark-primary .nav-sidebar>.nav-item>.nav-link.active, .sidebar-light-primary .nav-sidebar>.nav-item>.nav-link.active {
+    background-color:#330011;
+    color: #fff;
+}
+.card-custom{
+		  background-color: #b62159;	
+	  }
+.page-item.active .page-link {
+    z-index: 3;
+    color: #fff;
+    background-color: #b62159;
+    border-color: #b62159;
+}
+	  .modal-body{
+		background-color: #fbe9f0;  
+	  }
+.card-primary.card-outline {
+    border-top: 3px solid #b62159;	 
+} 
+
+.modal-title-custom {
+    margin-bottom: 0;
+    line-height: 1.5;
+	
+}
+.page-link {
+    position: relative;
+    display: block;
+    padding: 0.5rem 0.75rem;
+    margin-left: -1px;
+    line-height: 1.25;
+    color: #b62159;
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+}
+.btn-secondary {
+    color: #fff;
+    background-color: #b62159;
+    border-color: #b62159;
+    box-shadow: none;
+}

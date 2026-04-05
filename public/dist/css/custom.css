@@ -1,0 +1,573 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6c757d;
+    --success-color: #198754;
+    --info-color: #0dcaf0;
+    --warning-color: #ffc107;
+    --danger-color: #dc3545;
+    --light-color: #f8f9fa;
+    --dark-color: #212529;
+    --body-bg: #f4f7f6;
+    --card-border-radius: 0.75rem;
+    --btn-border-radius: 0.5rem;
+    --shadow-sm: 0 .125rem .25rem rgba(0, 0, 0, .075);
+    --shadow: 0 .5rem 1rem rgba(0, 0, 0, .15);
+    --shadow-lg: 0 1rem 3rem rgba(0, 0, 0, .175);
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--body-bg);
+    color: #334155;
+}
+
+.content-wrapper {
+    background-color: var(--body-bg);
+    padding-top: 20px;
+}
+
+/* --- Cards --- */
+.card {
+    border: none;
+    border-radius: var(--card-border-radius);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin-bottom: 1.5rem;
+}
+
+.card:hover {
+    box-shadow: var(--shadow);
+}
+
+.card-header {
+    background-color: transparent;
+    border-bottom: 1px solid rgba(0, 0, 0, .05);
+    padding: 1.25rem;
+}
+
+.card-header-custom {
+    background-color: #052e52 !important;
+    color: white;
+    border-top-left-radius: var(--card-border-radius) !important;
+    border-top-right-radius: var(--card-border-radius) !important;
+}
+
+.card-title {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.card-body {
+    padding: 1.25rem;
+}
+
+/* --- Buttons --- */
+.btn {
+    border-radius: var(--btn-border-radius);
+    font-weight: 500;
+    padding: 0.5rem 1.25rem;
+    transition: all 0.2s;
+}
+
+.btn-primary {
+    background-color: #052e52;
+    border-color: #052e52;
+}
+
+.btn-primary:hover {
+    background-color: #083d6d;
+    border-color: #083d6d;
+}
+
+.btn-custom {
+    background-color: #0979d8;
+    color: white;
+}
+
+.btn-custom:hover {
+    background-color: #0a86f0;
+    color: white;
+}
+
+/* --- Sidebar --- */
+.main-sidebar {
+    box-shadow: var(--shadow);
+    overflow-x: hidden !important;
+}
+
+.sidebar {
+    overflow-x: hidden !important;
+}
+
+.sidebar-dark-primary {
+    background-color: #062e50 !important;
+}
+
+.nav-sidebar .nav-item .nav-link {
+    border-radius: 0.5rem;
+    margin: 2px 5px;
+    /* Reduced from 10px to prevent overflow */
+    padding: 10px 12px;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+
+.nav-sidebar .nav-item .nav-link p {
+    white-space: normal;
+    /* Allow text in sidebar to wrap if needed, or keep nowrap for cleaner look */
+}
+
+.nav-sidebar .nav-item .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    color: #fff !important;
+    box-shadow: none !important;
+}
+
+.nav-sidebar .nav-item .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.brand-link {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+    padding: 1rem 1.5rem !important;
+}
+
+/* Global Label Fix for wrapping issues */
+label {
+    white-space: nowrap !important;
+    max-width: none !important;
+    width: auto !important;
+    /* Overriding fixed-width inline styles that cause wrapping */
+    display: inline-block;
+}
+
+/* --- Forms --- */
+.form-control {
+    border-radius: 0.5rem;
+    padding: 0.6rem 1rem;
+    border: 1px solid #e2e8f0;
+}
+
+.form-control:focus {
+    border-color: #052e52;
+    box-shadow: 0 0 0 0.2rem rgba(5, 46, 82, 0.25);
+}
+
+/* --- Modals --- */
+.modal-content {
+    border-radius: 1rem;
+    border: none;
+    box-shadow: var(--shadow-lg);
+}
+
+.modal-header {
+    border-bottom: 1px solid rgba(0, 0, 0, .05);
+}
+
+.modal-footer {
+    border-top: 1px solid rgba(0, 0, 0, .05);
+}
+
+.modal-body {
+    background-color: #fff;
+    /* Changed from light blue to white for a cleaner look */
+    padding: 2rem;
+}
+
+/* --- DataTables & Pagination (Professional Standard) --- */
+.dataTables_wrapper {
+    padding: 1rem 0;
+}
+
+.dt-buttons {
+    margin-bottom: 1rem;
+}
+
+.dt-buttons .btn {
+    background-color: #052e52 !important;
+    border-color: #052e52 !important;
+    color: #fff !important;
+    font-size: 0.875rem;
+    padding: 0.4rem 0.8rem !important;
+    border-radius: 0.25rem !important;
+    /* Back to standard rounding */
+    margin-right: 5px;
+}
+
+.dt-buttons .btn:hover {
+    background-color: #083d6d !important;
+    opacity: 0.9;
+}
+
+.dataTables_wrapper .dataTables_filter {
+    float: right !important;
+    margin-bottom: 1rem;
+}
+
+.dataTables_wrapper .dataTables_length {
+    float: left !important;
+    margin-bottom: 1rem;
+}
+
+.dataTables_wrapper .dataTables_filter label,
+.dataTables_wrapper .dataTables_length label {
+    font-weight: 500;
+    color: #334155;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+}
+
+.dataTables_wrapper .dataTables_filter input,
+.dataTables_wrapper .dataTables_length select {
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 0.5rem !important;
+    padding: 0.45rem 1rem !important;
+    background-color: #f8fafc !important;
+    color: #1e293b !important;
+    font-size: 0.875rem !important;
+    transition: all 0.2s;
+    outline: none !important;
+}
+
+.dataTables_wrapper .dataTables_filter input:focus,
+.dataTables_wrapper .dataTables_length select:focus {
+    border-color: #052e52 !important;
+    background-color: #ffffff !important;
+    box-shadow: 0 0 0 3px rgba(5, 46, 82, 0.1) !important;
+}
+
+.table.dataTable {
+    border-collapse: collapse !important;
+    margin: 1rem 0 !important;
+    width: 100% !important;
+    border: 1px solid #dee2e6 !important;
+}
+
+.table.dataTable thead th {
+    background-color: #052e52 !important;
+    color: #ffffff !important;
+    text-align: left;
+    padding: 12px 35px 12px 15px !important;
+    /* Slightly more space */
+    font-weight: 600 !important;
+    border: 1px solid #042441 !important;
+    position: relative;
+    white-space: nowrap;
+}
+
+/* --- Clean DataTable Sorting Icons (No overlap) --- */
+table.dataTable thead .sorting:before,
+table.dataTable thead .sorting_asc:before,
+table.dataTable thead .sorting_desc:before {
+    content: "\f0dc" !important;
+    /* FontAwesome Sort Icon */
+    font-family: "Font Awesome 6 Free" !important;
+    font-weight: 900 !important;
+    right: 12px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    opacity: 0.3 !important;
+    font-size: 0.8rem !important;
+}
+
+table.dataTable thead .sorting_asc:before {
+    content: "\f0de" !important;
+    /* Up Arrow */
+    opacity: 1 !important;
+    color: #fff !important;
+}
+
+table.dataTable thead .sorting_desc:before {
+    content: "\f0dd" !important;
+    /* Down Arrow */
+    opacity: 1 !important;
+    color: #fff !important;
+}
+
+/* Hide the duplicate arrows */
+table.dataTable thead .sorting:after,
+table.dataTable thead .sorting_asc:after,
+table.dataTable thead .sorting_desc:after {
+    display: none !important;
+}
+
+.table.dataTable tbody td {
+    padding: 12px 15px !important;
+    border: 1px solid #dee2e6 !important;
+    vertical-align: middle !important;
+}
+
+.table.dataTable tbody tr:nth-of-type(even) {
+    background-color: #f8f9fa;
+}
+
+.table.dataTable tbody tr:hover {
+    background-color: #f1f3f5 !important;
+}
+
+/* Pagination (Standard) */
+.dataTables_paginate .pagination {
+    margin-top: 1rem;
+}
+
+.page-link {
+    color: #052e52 !important;
+    border: 1px solid #dee2e6 !important;
+}
+
+.page-item.active .page-link {
+    background-color: #052e52 !important;
+    border-color: #052e52 !important;
+    color: #fff !important;
+}
+
+/* --- Premium Modal Redesign --- */
+.modal-content {
+    border-radius: 1rem !important;
+    border: none !important;
+    box-shadow: 0 15px 50px rgba(5, 46, 82, 0.15) !important;
+    overflow: hidden;
+}
+
+.modal-header {
+    background: linear-gradient(135deg, #052e52 0%, #083d6d 100%) !important;
+    color: #ffffff !important;
+    border-bottom: none !important;
+    padding: 1.5rem !important;
+    position: relative;
+}
+
+.modal-header::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 1.5rem;
+    right: 1.5rem;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.modal-title {
+    font-weight: 700 !important;
+    font-size: 1.25rem !important;
+    letter-spacing: 0.025em;
+}
+
+.modal-header .close,
+.modal-header .btn-close {
+    color: #ffffff !important;
+    text-shadow: none !important;
+    opacity: 0.8 !important;
+    margin: -1.5rem -1.5rem -1.5rem auto !important;
+    padding: 1.5rem !important;
+    transition: all 0.2s;
+}
+
+.modal-header .close:hover {
+    opacity: 1 !important;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.modal-body {
+    padding: 2rem !important;
+    background-color: #ffffff !important;
+}
+
+.modal-footer {
+    padding: 1.25rem 2rem !important;
+    border-top: 1px solid #f1f5f9 !important;
+    background-color: #f8fafc !important;
+}
+
+.modal-footer .btn {
+    padding: 0.6rem 1.5rem !important;
+    font-weight: 600 !important;
+    border-radius: 0.5rem !important;
+}
+
+/* --- Utilities --- */
+.elevation-1,
+.elevation-2,
+.elevation-3,
+.elevation-4 {
+    box-shadow: var(--shadow-sm) !important;
+}
+
+/* Summernote Overrides */
+.note-editor.note-frame {
+    border-radius: 0.5rem;
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+}
+
+.ck-editor__editable {
+    min-height: 200px;
+}
+
+/* --- Dashboard Redesign (Compact Refinement) --- */
+.dashboard-header {
+    margin-bottom: 1rem;
+    padding: 1rem 0;
+}
+
+.dashboard-header h2 {
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 0.25rem;
+    font-size: 1.5rem;
+}
+
+.dashboard-header p {
+    color: #64748b;
+    font-size: 1rem;
+}
+
+.stat-card {
+    background: #ffffff;
+    border-radius: 0.75rem;
+    border: none;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.5rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    height: 100% !important;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.stat-card-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+
+.stat-card:hover .stat-card-icon {
+    transform: scale(1.05);
+}
+
+.stat-card-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.stat-card-title {
+    font-weight: 700;
+    color: #1e293b;
+    font-size: 1rem;
+    margin: 0;
+}
+
+.stat-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex-grow: 1;
+}
+
+.stat-list-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.stat-list-item:last-child {
+    border-bottom: none;
+}
+
+.stat-label {
+    color: #64748b;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.stat-count-badge {
+    font-weight: 700;
+    padding: 0.2rem 0.6rem;
+    border-radius: 2rem;
+    font-size: 0.75rem;
+}
+
+.stat-card-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    margin-top: 1rem;
+    padding: 0.6rem;
+    background: #f8fafc;
+    border-radius: 0.5rem;
+    color: #052e52;
+    font-weight: 700;
+    font-size: 0.8125rem;
+    text-decoration: none !important;
+    transition: all 0.2s;
+    border: 1px solid #e2e8f0;
+}
+
+.stat-card-link:hover {
+    background: #052e52;
+    color: #ffffff;
+    border-color: #052e52;
+}
+
+/* Dashboard Color Variants */
+.icon-contact {
+    background: #e0f2fe;
+    color: #0369a1;
+}
+
+.icon-enquiry {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.icon-intl {
+    background: #fefce8;
+    color: #a16207;
+}
+
+.icon-feedback {
+    background: #fae8ff;
+    color: #86198f;
+}
+
+.icon-tieup {
+    background: #f1f5f9;
+    color: #334155;
+}
+
+.icon-appointment {
+    background: #ffedd5;
+    color: #9a3412;
+}
+
+.count-primary {
+    background: #052e52;
+    color: #ffffff;
+}
+
+.count-soft {
+    background: #f1f5f9;
+    color: #475569;
+}
